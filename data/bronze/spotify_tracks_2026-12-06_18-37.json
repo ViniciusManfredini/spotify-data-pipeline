@@ -1,0 +1,4311 @@
+{
+    "items": [
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/711MCceyCBcFnzjGY4Q7Un",
+                            "id": "711MCceyCBcFnzjGY4Q7Un",
+                            "name": "AC/DC",
+                            "type": "artist",
+                            "uri": "spotify:artist:711MCceyCBcFnzjGY4Q7Un"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6mUdeDZCsExyJLMdAfDuwh"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6mUdeDZCsExyJLMdAfDuwh",
+                    "id": "6mUdeDZCsExyJLMdAfDuwh",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02ff191d7fbdb5a13eaf84132b",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851ff191d7fbdb5a13eaf84132b",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Back In Black",
+                    "release_date": "1980-07-25",
+                    "release_date_precision": "day",
+                    "total_tracks": 10,
+                    "type": "album",
+                    "uri": "spotify:album:6mUdeDZCsExyJLMdAfDuwh"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/711MCceyCBcFnzjGY4Q7Un",
+                        "id": "711MCceyCBcFnzjGY4Q7Un",
+                        "name": "AC/DC",
+                        "type": "artist",
+                        "uri": "spotify:artist:711MCceyCBcFnzjGY4Q7Un"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 256000,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "AUAP08000046"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj"
+                },
+                "href": "https://api.spotify.com/v1/tracks/08mG3Y1vljYA6bvDt4Wqkj",
+                "id": "08mG3Y1vljYA6bvDt4Wqkj",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Back In Black",
+                "track_number": 6,
+                "type": "track",
+                "uri": "spotify:track:08mG3Y1vljYA6bvDt4Wqkj"
+            },
+            "played_at": "2026-12-05T22:00:34.004Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/5eAWCfyUhZtHHtBdNk56l1",
+                            "id": "5eAWCfyUhZtHHtBdNk56l1",
+                            "name": "System Of A Down",
+                            "type": "artist",
+                            "uri": "spotify:artist:5eAWCfyUhZtHHtBdNk56l1"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3QxX3NbWyLlLG6lP1xveL3"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3QxX3NbWyLlLG6lP1xveL3",
+                    "id": "3QxX3NbWyLlLG6lP1xveL3",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273f5e7b2e5adaa87430a3eccff",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02f5e7b2e5adaa87430a3eccff",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851f5e7b2e5adaa87430a3eccff",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Hypnotize",
+                    "release_date": "2005-11-22",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:3QxX3NbWyLlLG6lP1xveL3"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/5eAWCfyUhZtHHtBdNk56l1",
+                        "id": "5eAWCfyUhZtHHtBdNk56l1",
+                        "name": "System Of A Down",
+                        "type": "artist",
+                        "uri": "spotify:artist:5eAWCfyUhZtHHtBdNk56l1"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 167906,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USSM10505340"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1VNWaY3uNfoeWqb5U8x2QX"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1VNWaY3uNfoeWqb5U8x2QX",
+                "id": "1VNWaY3uNfoeWqb5U8x2QX",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Lonely Day",
+                "track_number": 11,
+                "type": "track",
+                "uri": "spotify:track:1VNWaY3uNfoeWqb5U8x2QX"
+            },
+            "played_at": "2026-12-05T22:00:17.725Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "compilation",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                            "id": "7oPftvlwr6VrsViSDV7fJY",
+                            "name": "Green Day",
+                            "type": "artist",
+                            "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/1wO2srr9om17YtEvouoBue"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/1wO2srr9om17YtEvouoBue",
+                    "id": "1wO2srr9om17YtEvouoBue",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2737e547333cf087b8cfc535444",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e027e547333cf087b8cfc535444",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048517e547333cf087b8cfc535444",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "American Idiot - The Original Broadway Cast Recording",
+                    "release_date": "2010-04-20",
+                    "release_date_precision": "day",
+                    "total_tracks": 22,
+                    "type": "album",
+                    "uri": "spotify:album:1wO2srr9om17YtEvouoBue"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                        "id": "7oPftvlwr6VrsViSDV7fJY",
+                        "name": "Green Day",
+                        "type": "artist",
+                        "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 203640,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRE11000263"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5nGCVIpxp0u4AYpVpK0pv4"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5nGCVIpxp0u4AYpVpK0pv4",
+                "id": "5nGCVIpxp0u4AYpVpK0pv4",
+                "is_local": false,
+                "is_playable": true,
+                "name": "When It's Time",
+                "track_number": 22,
+                "type": "track",
+                "uri": "spotify:track:5nGCVIpxp0u4AYpVpK0pv4"
+            },
+            "played_at": "2026-12-05T21:57:29.385Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/5nGIFgo0shDenQYSE0Sn7c",
+                            "id": "5nGIFgo0shDenQYSE0Sn7c",
+                            "name": "Evanescence",
+                            "type": "artist",
+                            "uri": "spotify:artist:5nGIFgo0shDenQYSE0Sn7c"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/02w1xMzzdF2OJxTeh1basm",
+                    "id": "02w1xMzzdF2OJxTeh1basm",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Fallen",
+                    "release_date": "2003-03-04",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:02w1xMzzdF2OJxTeh1basm"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/5nGIFgo0shDenQYSE0Sn7c"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/5nGIFgo0shDenQYSE0Sn7c",
+                        "id": "5nGIFgo0shDenQYSE0Sn7c",
+                        "name": "Evanescence",
+                        "type": "artist",
+                        "uri": "spotify:artist:5nGIFgo0shDenQYSE0Sn7c"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 235893,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWU30200093"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp"
+                },
+                "href": "https://api.spotify.com/v1/tracks/0COqiPhxzoWICwFCS4eZcp",
+                "id": "0COqiPhxzoWICwFCS4eZcp",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Bring Me To Life",
+                "track_number": 2,
+                "type": "track",
+                "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp"
+            },
+            "played_at": "2026-12-05T21:54:05.220Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                            "id": "0L8ExT028jH3ddEcZwqJJ5",
+                            "name": "Red Hot Chili Peppers",
+                            "type": "artist",
+                            "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6deiaArbeoqp1xPEGdEKp1"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6deiaArbeoqp1xPEGdEKp1",
+                    "id": "6deiaArbeoqp1xPEGdEKp1",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851de1af2785a83cc660155a0c4",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "By the Way (Deluxe Edition)",
+                    "release_date": "2002-07-09",
+                    "release_date_precision": "day",
+                    "total_tracks": 18,
+                    "type": "album",
+                    "uri": "spotify:album:6deiaArbeoqp1xPEGdEKp1"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                        "id": "0L8ExT028jH3ddEcZwqJJ5",
+                        "name": "Red Hot Chili Peppers",
+                        "type": "artist",
+                        "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 216933,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB10201688"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1f2V8U1BiWaC9aJWmpOARe",
+                "id": "1f2V8U1BiWaC9aJWmpOARe",
+                "is_local": false,
+                "is_playable": true,
+                "name": "By the Way",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:1f2V8U1BiWaC9aJWmpOARe"
+            },
+            "played_at": "2026-12-05T21:50:08.776Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ",
+                            "id": "5LfGQac0EIXyAN8aUwmNAQ",
+                            "name": "The Offspring",
+                            "type": "artist",
+                            "uri": "spotify:artist:5LfGQac0EIXyAN8aUwmNAQ"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/67v63ubEsvDUQkYMzI7A9t"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/67v63ubEsvDUQkYMzI7A9t",
+                    "id": "67v63ubEsvDUQkYMzI7A9t",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273890ce61533a89e00ce593fcb",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02890ce61533a89e00ce593fcb",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851890ce61533a89e00ce593fcb",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Rise And Fall, Rage And Grace",
+                    "release_date": "2008-06-17",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:67v63ubEsvDUQkYMzI7A9t"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ",
+                        "id": "5LfGQac0EIXyAN8aUwmNAQ",
+                        "name": "The Offspring",
+                        "type": "artist",
+                        "uri": "spotify:artist:5LfGQac0EIXyAN8aUwmNAQ"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 177826,
+                "explicit": true,
+                "external_ids": {
+                    "isrc": "USSM10801605"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/6TfBA04WJ3X1d1wXhaCFVT"
+                },
+                "href": "https://api.spotify.com/v1/tracks/6TfBA04WJ3X1d1wXhaCFVT",
+                "id": "6TfBA04WJ3X1d1wXhaCFVT",
+                "is_local": false,
+                "is_playable": true,
+                "name": "You're Gonna Go Far, Kid",
+                "track_number": 3,
+                "type": "track",
+                "uri": "spotify:track:6TfBA04WJ3X1d1wXhaCFVT"
+            },
+            "played_at": "2026-12-05T21:46:31.382Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0JDkhL4rjiPNEp92jAgJnS"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0JDkhL4rjiPNEp92jAgJnS",
+                            "id": "0JDkhL4rjiPNEp92jAgJnS",
+                            "name": "Roy Orbison",
+                            "type": "artist",
+                            "uri": "spotify:artist:0JDkhL4rjiPNEp92jAgJnS"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/1UPcuqLY9PC99fQAqWgrSU"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/1UPcuqLY9PC99fQAqWgrSU",
+                    "id": "1UPcuqLY9PC99fQAqWgrSU",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273ef89c52c42eaf1f89347a16c",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02ef89c52c42eaf1f89347a16c",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851ef89c52c42eaf1f89347a16c",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Mystery Girl",
+                    "release_date": "1989",
+                    "release_date_precision": "year",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:1UPcuqLY9PC99fQAqWgrSU"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0JDkhL4rjiPNEp92jAgJnS"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0JDkhL4rjiPNEp92jAgJnS",
+                        "id": "0JDkhL4rjiPNEp92jAgJnS",
+                        "name": "Roy Orbison",
+                        "type": "artist",
+                        "uri": "spotify:artist:0JDkhL4rjiPNEp92jAgJnS"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 210266,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USLIC0701008"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/6r20M5DWYdIoCDmDViBxuz"
+                },
+                "href": "https://api.spotify.com/v1/tracks/6r20M5DWYdIoCDmDViBxuz",
+                "id": "6r20M5DWYdIoCDmDViBxuz",
+                "is_local": false,
+                "is_playable": true,
+                "name": "You Got It",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:6r20M5DWYdIoCDmDViBxuz"
+            },
+            "played_at": "2026-12-05T21:43:33.059Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                            "id": "3ohcHMuUq1717s8AH17hfT",
+                            "name": "The White Buffalo",
+                            "type": "artist",
+                            "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/35auz2eZw20AyQIHPcqZq9"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/35auz2eZw20AyQIHPcqZq9",
+                    "id": "35auz2eZw20AyQIHPcqZq9",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2736ad2e147ee664776649d106b",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e026ad2e147ee664776649d106b",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048516ad2e147ee664776649d106b",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Love and the Death of Damnation",
+                    "release_date": "2015-08-21",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:35auz2eZw20AyQIHPcqZq9"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                        "id": "3ohcHMuUq1717s8AH17hfT",
+                        "name": "The White Buffalo",
+                        "type": "artist",
+                        "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 246640,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "US6KF1500507"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1lDTsn8jQjhMcb2LakxVNV"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1lDTsn8jQjhMcb2LakxVNV",
+                "id": "1lDTsn8jQjhMcb2LakxVNV",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Last Call to Heaven",
+                "track_number": 8,
+                "type": "track",
+                "uri": "spotify:track:1lDTsn8jQjhMcb2LakxVNV"
+            },
+            "played_at": "2026-12-05T21:40:02.285Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                            "id": "6XyY86QOPPrYVGvF9ch6wz",
+                            "name": "Linkin Park",
+                            "type": "artist",
+                            "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4XHIjbhjRmqWlosjj5rqSI"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4XHIjbhjRmqWlosjj5rqSI",
+                    "id": "4XHIjbhjRmqWlosjj5rqSI",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273987fb4c5ec8790e9f637a4a4",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02987fb4c5ec8790e9f637a4a4",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851987fb4c5ec8790e9f637a4a4",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "LIVING THINGS",
+                    "release_date": "2012-06-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:4XHIjbhjRmqWlosjj5rqSI"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                        "id": "6XyY86QOPPrYVGvF9ch6wz",
+                        "name": "Linkin Park",
+                        "type": "artist",
+                        "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 205400,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB11200795"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1r1fPuhj9H4VdXr7OK6FL5"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1r1fPuhj9H4VdXr7OK6FL5",
+                "id": "1r1fPuhj9H4VdXr7OK6FL5",
+                "is_local": false,
+                "is_playable": true,
+                "name": "CASTLE OF GLASS",
+                "track_number": 6,
+                "type": "track",
+                "uri": "spotify:track:1r1fPuhj9H4VdXr7OK6FL5"
+            },
+            "played_at": "2026-12-05T21:35:55.171Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "compilation",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of",
+                            "id": "0LyfQWJT6nXafLPZqxe9Of",
+                            "name": "Various Artists",
+                            "type": "artist",
+                            "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6m0ujeVVyjmchwixlbkbSd"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6m0ujeVVyjmchwixlbkbSd",
+                    "id": "6m0ujeVVyjmchwixlbkbSd",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2739673894df417397f5a1e01bd",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e029673894df417397f5a1e01bd",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048519673894df417397f5a1e01bd",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Surf's Up Music From The Motion Picture",
+                    "release_date": "2007-06-05",
+                    "release_date_precision": "day",
+                    "total_tracks": 14,
+                    "type": "album",
+                    "uri": "spotify:album:6m0ujeVVyjmchwixlbkbSd"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/4uN3DsfENc7dp0OLO0FEIb",
+                        "id": "4uN3DsfENc7dp0OLO0FEIb",
+                        "name": "Sugar Ray",
+                        "type": "artist",
+                        "uri": "spotify:artist:4uN3DsfENc7dp0OLO0FEIb"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 251466,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USH7E0700003"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/02TQFXm2cV6uwOr2OmlYBC"
+                },
+                "href": "https://api.spotify.com/v1/tracks/02TQFXm2cV6uwOr2OmlYBC",
+                "id": "02TQFXm2cV6uwOr2OmlYBC",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Into Yesterday",
+                "track_number": 8,
+                "type": "track",
+                "uri": "spotify:track:02TQFXm2cV6uwOr2OmlYBC"
+            },
+            "played_at": "2026-12-05T21:32:29.258Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0cQbJU1aAzvbEmTuljWLlF",
+                            "id": "0cQbJU1aAzvbEmTuljWLlF",
+                            "name": "No Doubt",
+                            "type": "artist",
+                            "uri": "spotify:artist:0cQbJU1aAzvbEmTuljWLlF"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3VekjWskUut57hx6W9wqL8"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3VekjWskUut57hx6W9wqL8",
+                    "id": "3VekjWskUut57hx6W9wqL8",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2736ebd5e789646a833b8f7d4ba",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e026ebd5e789646a833b8f7d4ba",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048516ebd5e789646a833b8f7d4ba",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Tragic Kingdom",
+                    "release_date": "1995-10-10",
+                    "release_date_precision": "day",
+                    "total_tracks": 14,
+                    "type": "album",
+                    "uri": "spotify:album:3VekjWskUut57hx6W9wqL8"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0cQbJU1aAzvbEmTuljWLlF",
+                        "id": "0cQbJU1aAzvbEmTuljWLlF",
+                        "name": "No Doubt",
+                        "type": "artist",
+                        "uri": "spotify:artist:0cQbJU1aAzvbEmTuljWLlF"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 263560,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USIR19500279"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/6urCAbunOQI4bLhmGpX7iS"
+                },
+                "href": "https://api.spotify.com/v1/tracks/6urCAbunOQI4bLhmGpX7iS",
+                "id": "6urCAbunOQI4bLhmGpX7iS",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Don't Speak",
+                "track_number": 10,
+                "type": "track",
+                "uri": "spotify:track:6urCAbunOQI4bLhmGpX7iS"
+            },
+            "played_at": "2026-12-05T21:28:10.187Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "single",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                            "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                            "name": "Avenged Sevenfold",
+                            "type": "artist",
+                            "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/74n2zwxeFpTANK5e9z3LsK"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/74n2zwxeFpTANK5e9z3LsK",
+                    "id": "74n2zwxeFpTANK5e9z3LsK",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2734799eecf1843c6d9742bc023",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e024799eecf1843c6d9742bc023",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048514799eecf1843c6d9742bc023",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Carry On",
+                    "release_date": "2012-09-24",
+                    "release_date_precision": "day",
+                    "total_tracks": 1,
+                    "type": "album",
+                    "uri": "spotify:album:74n2zwxeFpTANK5e9z3LsK"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                        "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                        "name": "Avenged Sevenfold",
+                        "type": "artist",
+                        "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 255076,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB11202570"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1hrfvLgEC9lci0kB89QEQ0"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1hrfvLgEC9lci0kB89QEQ0",
+                "id": "1hrfvLgEC9lci0kB89QEQ0",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Carry On",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:1hrfvLgEC9lci0kB89QEQ0"
+            },
+            "played_at": "2026-12-05T21:23:11.973Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/2hl0xAkS2AIRAu23TVMBG1"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/2hl0xAkS2AIRAu23TVMBG1",
+                            "id": "2hl0xAkS2AIRAu23TVMBG1",
+                            "name": "Kansas",
+                            "type": "artist",
+                            "uri": "spotify:artist:2hl0xAkS2AIRAu23TVMBG1"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/7MejfRSNnrpcLZIxkeZDqR",
+                    "id": "7MejfRSNnrpcLZIxkeZDqR",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048511be40e44db112e123e5e8b51",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Leftoverture (Expanded Edition)",
+                    "release_date": "1976",
+                    "release_date_precision": "year",
+                    "total_tracks": 10,
+                    "type": "album",
+                    "uri": "spotify:album:7MejfRSNnrpcLZIxkeZDqR"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/2hl0xAkS2AIRAu23TVMBG1"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/2hl0xAkS2AIRAu23TVMBG1",
+                        "id": "2hl0xAkS2AIRAu23TVMBG1",
+                        "name": "Kansas",
+                        "type": "artist",
+                        "uri": "spotify:artist:2hl0xAkS2AIRAu23TVMBG1"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 323000,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USSM17600874"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4DMKwE2E2iYDKY01C335Uw",
+                "id": "4DMKwE2E2iYDKY01C335Uw",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Carry on Wayward Son",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:4DMKwE2E2iYDKY01C335Uw"
+            },
+            "played_at": "2026-12-05T21:17:09.481Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/2hl0xAkS2AIRAu23TVMBG1"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/2hl0xAkS2AIRAu23TVMBG1",
+                            "id": "2hl0xAkS2AIRAu23TVMBG1",
+                            "name": "Kansas",
+                            "type": "artist",
+                            "uri": "spotify:artist:2hl0xAkS2AIRAu23TVMBG1"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/7MejfRSNnrpcLZIxkeZDqR"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/7MejfRSNnrpcLZIxkeZDqR",
+                    "id": "7MejfRSNnrpcLZIxkeZDqR",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2731be40e44db112e123e5e8b51",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e021be40e44db112e123e5e8b51",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048511be40e44db112e123e5e8b51",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Leftoverture (Expanded Edition)",
+                    "release_date": "1976",
+                    "release_date_precision": "year",
+                    "total_tracks": 10,
+                    "type": "album",
+                    "uri": "spotify:album:7MejfRSNnrpcLZIxkeZDqR"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/2hl0xAkS2AIRAu23TVMBG1"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/2hl0xAkS2AIRAu23TVMBG1",
+                        "id": "2hl0xAkS2AIRAu23TVMBG1",
+                        "name": "Kansas",
+                        "type": "artist",
+                        "uri": "spotify:artist:2hl0xAkS2AIRAu23TVMBG1"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 323000,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USSM17600874"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4DMKwE2E2iYDKY01C335Uw"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4DMKwE2E2iYDKY01C335Uw",
+                "id": "4DMKwE2E2iYDKY01C335Uw",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Carry on Wayward Son",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:4DMKwE2E2iYDKY01C335Uw"
+            },
+            "played_at": "2026-12-05T18:46:24.126Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "compilation",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/6w7j5wQ5AI5OQYlcM15s2L"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/6w7j5wQ5AI5OQYlcM15s2L",
+                            "id": "6w7j5wQ5AI5OQYlcM15s2L",
+                            "name": "Extreme",
+                            "type": "artist",
+                            "uri": "spotify:artist:6w7j5wQ5AI5OQYlcM15s2L"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4bQ3DhbAEU6zhWFRhDNF3r"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4bQ3DhbAEU6zhWFRhDNF3r",
+                    "id": "4bQ3DhbAEU6zhWFRhDNF3r",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2731906efe659ae0615317eb5a4",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e021906efe659ae0615317eb5a4",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048511906efe659ae0615317eb5a4",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Extreme II: Pornograffitti (Deluxe)",
+                    "release_date": "1990-08-07",
+                    "release_date_precision": "day",
+                    "total_tracks": 23,
+                    "type": "album",
+                    "uri": "spotify:album:4bQ3DhbAEU6zhWFRhDNF3r"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/6w7j5wQ5AI5OQYlcM15s2L"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/6w7j5wQ5AI5OQYlcM15s2L",
+                        "id": "6w7j5wQ5AI5OQYlcM15s2L",
+                        "name": "Extreme",
+                        "type": "artist",
+                        "uri": "spotify:artist:6w7j5wQ5AI5OQYlcM15s2L"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 334000,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USAM19090005"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/58c8pMaXi3xdpBIVfG6WGC"
+                },
+                "href": "https://api.spotify.com/v1/tracks/58c8pMaXi3xdpBIVfG6WGC",
+                "id": "58c8pMaXi3xdpBIVfG6WGC",
+                "is_local": false,
+                "is_playable": true,
+                "name": "More Than Words",
+                "track_number": 5,
+                "type": "track",
+                "uri": "spotify:track:58c8pMaXi3xdpBIVfG6WGC"
+            },
+            "played_at": "2026-12-05T18:45:15.999Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                            "id": "7oPftvlwr6VrsViSDV7fJY",
+                            "name": "Green Day",
+                            "type": "artist",
+                            "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3ifIxGNsG1XmLdoanRRIWB"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3ifIxGNsG1XmLdoanRRIWB",
+                    "id": "3ifIxGNsG1XmLdoanRRIWB",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2736869f1cd33bf72e00313520d",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e026869f1cd33bf72e00313520d",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048516869f1cd33bf72e00313520d",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Warning",
+                    "release_date": "2000-10-03",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:3ifIxGNsG1XmLdoanRRIWB"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                        "id": "7oPftvlwr6VrsViSDV7fJY",
+                        "name": "Green Day",
+                        "type": "artist",
+                        "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 168226,
+                "explicit": true,
+                "external_ids": {
+                    "isrc": "USRE10000925"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4qjfQnccStTR8zNsb6Mizo"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4qjfQnccStTR8zNsb6Mizo",
+                "id": "4qjfQnccStTR8zNsb6Mizo",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Minority",
+                "track_number": 11,
+                "type": "track",
+                "uri": "spotify:track:4qjfQnccStTR8zNsb6Mizo"
+            },
+            "played_at": "2026-12-05T18:39:41.499Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                            "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                            "name": "Avenged Sevenfold",
+                            "type": "artist",
+                            "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3Id3VUk9jSKBD1guNo1buF"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3Id3VUk9jSKBD1guNo1buF",
+                    "id": "3Id3VUk9jSKBD1guNo1buF",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27333c52ca8309741c6999ca742",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0233c52ca8309741c6999ca742",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485133c52ca8309741c6999ca742",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Avenged Sevenfold",
+                    "release_date": "2007-10-26",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:3Id3VUk9jSKBD1guNo1buF"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                        "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                        "name": "Avenged Sevenfold",
+                        "type": "artist",
+                        "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 251533,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB10703996"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/7MOQrtXMNImAq5TrPZzC0w"
+                },
+                "href": "https://api.spotify.com/v1/tracks/7MOQrtXMNImAq5TrPZzC0w",
+                "id": "7MOQrtXMNImAq5TrPZzC0w",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Gunslinger",
+                "track_number": 5,
+                "type": "track",
+                "uri": "spotify:track:7MOQrtXMNImAq5TrPZzC0w"
+            },
+            "played_at": "2026-12-05T18:36:52.799Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                            "id": "0L8ExT028jH3ddEcZwqJJ5",
+                            "name": "Red Hot Chili Peppers",
+                            "type": "artist",
+                            "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2Y9IRtehByVkegoD7TcLfi"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2Y9IRtehByVkegoD7TcLfi",
+                    "id": "2Y9IRtehByVkegoD7TcLfi",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27394d08ab63e57b0cae74e8595",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485194d08ab63e57b0cae74e8595",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Californication (Deluxe Edition)",
+                    "release_date": "1999-06-08",
+                    "release_date_precision": "day",
+                    "total_tracks": 18,
+                    "type": "album",
+                    "uri": "spotify:album:2Y9IRtehByVkegoD7TcLfi"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                        "id": "0L8ExT028jH3ddEcZwqJJ5",
+                        "name": "Red Hot Chili Peppers",
+                        "type": "artist",
+                        "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 215906,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB19900674"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1G391cbiT3v3Cywg8T7DM1"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1G391cbiT3v3Cywg8T7DM1",
+                "id": "1G391cbiT3v3Cywg8T7DM1",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Scar Tissue",
+                "track_number": 3,
+                "type": "track",
+                "uri": "spotify:track:1G391cbiT3v3Cywg8T7DM1"
+            },
+            "played_at": "2026-12-05T18:32:40.792Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/3qm84nBOXUEQ2vnTfUTTFC",
+                            "id": "3qm84nBOXUEQ2vnTfUTTFC",
+                            "name": "Guns N' Roses",
+                            "type": "artist",
+                            "uri": "spotify:artist:3qm84nBOXUEQ2vnTfUTTFC"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/0CxPbTRARqKUYighiEY9Sz"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/0CxPbTRARqKUYighiEY9Sz",
+                    "id": "0CxPbTRARqKUYighiEY9Sz",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273e44963b8bb127552ac761873",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851e44963b8bb127552ac761873",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Use Your Illusion I",
+                    "release_date": "1991-09-17",
+                    "release_date_precision": "day",
+                    "total_tracks": 16,
+                    "type": "album",
+                    "uri": "spotify:album:0CxPbTRARqKUYighiEY9Sz"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/3qm84nBOXUEQ2vnTfUTTFC",
+                        "id": "3qm84nBOXUEQ2vnTfUTTFC",
+                        "name": "Guns N' Roses",
+                        "type": "artist",
+                        "uri": "spotify:artist:3qm84nBOXUEQ2vnTfUTTFC"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 536066,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USGF19141510"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3YRCqOhFifThpSRFJ1VWFM"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3YRCqOhFifThpSRFJ1VWFM",
+                "id": "3YRCqOhFifThpSRFJ1VWFM",
+                "is_local": false,
+                "is_playable": true,
+                "name": "November Rain",
+                "track_number": 10,
+                "type": "track",
+                "uri": "spotify:track:3YRCqOhFifThpSRFJ1VWFM"
+            },
+            "played_at": "2026-12-05T18:29:04.406Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                            "id": "0L8ExT028jH3ddEcZwqJJ5",
+                            "name": "Red Hot Chili Peppers",
+                            "type": "artist",
+                            "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/30Perjew8HyGkdSmqguYyg",
+                    "id": "30Perjew8HyGkdSmqguYyg",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02153d79816d853f2694b2cc70",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851153d79816d853f2694b2cc70",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Blood Sugar Sex Magik (Deluxe Edition)",
+                    "release_date": "1991-09-24",
+                    "release_date_precision": "day",
+                    "total_tracks": 19,
+                    "type": "album",
+                    "uri": "spotify:album:30Perjew8HyGkdSmqguYyg"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                        "id": "0L8ExT028jH3ddEcZwqJJ5",
+                        "name": "Red Hot Chili Peppers",
+                        "type": "artist",
+                        "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 264306,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB19901576"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3d9DChrdc6BOeFsbrZ3Is0"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3d9DChrdc6BOeFsbrZ3Is0",
+                "id": "3d9DChrdc6BOeFsbrZ3Is0",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Under the Bridge",
+                "track_number": 11,
+                "type": "track",
+                "uri": "spotify:track:3d9DChrdc6BOeFsbrZ3Is0"
+            },
+            "played_at": "2026-12-05T18:20:07.803Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                            "id": "0L8ExT028jH3ddEcZwqJJ5",
+                            "name": "Red Hot Chili Peppers",
+                            "type": "artist",
+                            "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/30Perjew8HyGkdSmqguYyg",
+                    "id": "30Perjew8HyGkdSmqguYyg",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02153d79816d853f2694b2cc70",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851153d79816d853f2694b2cc70",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Blood Sugar Sex Magik (Deluxe Edition)",
+                    "release_date": "1991-09-24",
+                    "release_date_precision": "day",
+                    "total_tracks": 19,
+                    "type": "album",
+                    "uri": "spotify:album:30Perjew8HyGkdSmqguYyg"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5",
+                        "id": "0L8ExT028jH3ddEcZwqJJ5",
+                        "name": "Red Hot Chili Peppers",
+                        "type": "artist",
+                        "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 264306,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB19901576"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3d9DChrdc6BOeFsbrZ3Is0"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3d9DChrdc6BOeFsbrZ3Is0",
+                "id": "3d9DChrdc6BOeFsbrZ3Is0",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Under the Bridge",
+                "track_number": 11,
+                "type": "track",
+                "uri": "spotify:track:3d9DChrdc6BOeFsbrZ3Is0"
+            },
+            "played_at": "2026-12-05T13:11:53.635Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7t0rwkOPGlDPEhaOcVtOt9",
+                            "id": "7t0rwkOPGlDPEhaOcVtOt9",
+                            "name": "The Cranberries",
+                            "type": "artist",
+                            "uri": "spotify:artist:7t0rwkOPGlDPEhaOcVtOt9"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6E2UIe7qUVYi6v2fVbGddX"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6E2UIe7qUVYi6v2fVbGddX",
+                    "id": "6E2UIe7qUVYi6v2fVbGddX",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27320a28883cdd0fc7d5f85a9a9",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485120a28883cdd0fc7d5f85a9a9",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "No Need To Argue (2025 Remastered)",
+                    "release_date": "1994",
+                    "release_date_precision": "year",
+                    "total_tracks": 13,
+                    "type": "album",
+                    "uri": "spotify:album:6E2UIe7qUVYi6v2fVbGddX"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7t0rwkOPGlDPEhaOcVtOt9",
+                        "id": "7t0rwkOPGlDPEhaOcVtOt9",
+                        "name": "The Cranberries",
+                        "type": "artist",
+                        "uri": "spotify:artist:7t0rwkOPGlDPEhaOcVtOt9"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 305626,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USUM72009888"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3gjHnylel3PTRpjS44ocqr"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3gjHnylel3PTRpjS44ocqr",
+                "id": "3gjHnylel3PTRpjS44ocqr",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Zombie - 2025 Remastered",
+                "track_number": 4,
+                "type": "track",
+                "uri": "spotify:track:3gjHnylel3PTRpjS44ocqr"
+            },
+            "played_at": "2026-12-05T12:59:02.528Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7t0rwkOPGlDPEhaOcVtOt9",
+                            "id": "7t0rwkOPGlDPEhaOcVtOt9",
+                            "name": "The Cranberries",
+                            "type": "artist",
+                            "uri": "spotify:artist:7t0rwkOPGlDPEhaOcVtOt9"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6E2UIe7qUVYi6v2fVbGddX"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6E2UIe7qUVYi6v2fVbGddX",
+                    "id": "6E2UIe7qUVYi6v2fVbGddX",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27320a28883cdd0fc7d5f85a9a9",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0220a28883cdd0fc7d5f85a9a9",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485120a28883cdd0fc7d5f85a9a9",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "No Need To Argue (2025 Remastered)",
+                    "release_date": "1994",
+                    "release_date_precision": "year",
+                    "total_tracks": 13,
+                    "type": "album",
+                    "uri": "spotify:album:6E2UIe7qUVYi6v2fVbGddX"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7t0rwkOPGlDPEhaOcVtOt9",
+                        "id": "7t0rwkOPGlDPEhaOcVtOt9",
+                        "name": "The Cranberries",
+                        "type": "artist",
+                        "uri": "spotify:artist:7t0rwkOPGlDPEhaOcVtOt9"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 305626,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USUM72009888"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3gjHnylel3PTRpjS44ocqr"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3gjHnylel3PTRpjS44ocqr",
+                "id": "3gjHnylel3PTRpjS44ocqr",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Zombie - 2025 Remastered",
+                "track_number": 4,
+                "type": "track",
+                "uri": "spotify:track:3gjHnylel3PTRpjS44ocqr"
+            },
+            "played_at": "2026-12-05T12:29:59.052Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/2p4FqHnazRucYQHyDCdBrJ",
+                            "id": "2p4FqHnazRucYQHyDCdBrJ",
+                            "name": "Simple Plan",
+                            "type": "artist",
+                            "uri": "spotify:artist:2p4FqHnazRucYQHyDCdBrJ"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3W6TEVlmaP22E4KvWY9HrS"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3W6TEVlmaP22E4KvWY9HrS",
+                    "id": "3W6TEVlmaP22E4KvWY9HrS",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273fbee462a3aa4e7ea05e07aa5",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02fbee462a3aa4e7ea05e07aa5",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851fbee462a3aa4e7ea05e07aa5",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "No Pads, No Helmets...Just Balls (15th Anniversary Tour Edition)",
+                    "release_date": "2002-03-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 19,
+                    "type": "album",
+                    "uri": "spotify:album:3W6TEVlmaP22E4KvWY9HrS"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/2p4FqHnazRucYQHyDCdBrJ",
+                        "id": "2p4FqHnazRucYQHyDCdBrJ",
+                        "name": "Simple Plan",
+                        "type": "artist",
+                        "uri": "spotify:artist:2p4FqHnazRucYQHyDCdBrJ"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 277026,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USAT20200143"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4j3X4KX8rURekAVIFUhI23"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4j3X4KX8rURekAVIFUhI23",
+                "id": "4j3X4KX8rURekAVIFUhI23",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Perfect",
+                "track_number": 12,
+                "type": "track",
+                "uri": "spotify:track:4j3X4KX8rURekAVIFUhI23"
+            },
+            "played_at": "2026-12-05T12:29:01.733Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "single",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                            "id": "3ohcHMuUq1717s8AH17hfT",
+                            "name": "The White Buffalo",
+                            "type": "artist",
+                            "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/5ojVLwdqDUQQ2fXzT9dgR0"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/5ojVLwdqDUQQ2fXzT9dgR0",
+                    "id": "5ojVLwdqDUQQ2fXzT9dgR0",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273a12b9e4104d993cd3c913a9e",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02a12b9e4104d993cd3c913a9e",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851a12b9e4104d993cd3c913a9e",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Fantasy",
+                    "release_date": "2021-02-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 1,
+                    "type": "album",
+                    "uri": "spotify:album:5ojVLwdqDUQQ2fXzT9dgR0"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                        "id": "3ohcHMuUq1717s8AH17hfT",
+                        "name": "The White Buffalo",
+                        "type": "artist",
+                        "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 168640,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "US6KF1500509"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3Oq5MmZ16IynwQUps3ojCd"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3Oq5MmZ16IynwQUps3ojCd",
+                "id": "3Oq5MmZ16IynwQUps3ojCd",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Fantasy",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:3Oq5MmZ16IynwQUps3ojCd"
+            },
+            "played_at": "2026-12-05T12:24:24.168Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "single",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                            "id": "3ohcHMuUq1717s8AH17hfT",
+                            "name": "The White Buffalo",
+                            "type": "artist",
+                            "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/5ojVLwdqDUQQ2fXzT9dgR0"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/5ojVLwdqDUQQ2fXzT9dgR0",
+                    "id": "5ojVLwdqDUQQ2fXzT9dgR0",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273a12b9e4104d993cd3c913a9e",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02a12b9e4104d993cd3c913a9e",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851a12b9e4104d993cd3c913a9e",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Fantasy",
+                    "release_date": "2021-02-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 1,
+                    "type": "album",
+                    "uri": "spotify:album:5ojVLwdqDUQQ2fXzT9dgR0"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/3ohcHMuUq1717s8AH17hfT"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/3ohcHMuUq1717s8AH17hfT",
+                        "id": "3ohcHMuUq1717s8AH17hfT",
+                        "name": "The White Buffalo",
+                        "type": "artist",
+                        "uri": "spotify:artist:3ohcHMuUq1717s8AH17hfT"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 168640,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "US6KF1500509"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/3Oq5MmZ16IynwQUps3ojCd"
+                },
+                "href": "https://api.spotify.com/v1/tracks/3Oq5MmZ16IynwQUps3ojCd",
+                "id": "3Oq5MmZ16IynwQUps3ojCd",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Fantasy",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:3Oq5MmZ16IynwQUps3ojCd"
+            },
+            "played_at": "2026-12-05T11:57:00.394Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                            "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                            "name": "Avenged Sevenfold",
+                            "type": "artist",
+                            "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/7vfuTRXIAYJz5Uc8SddnTr"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/7vfuTRXIAYJz5Uc8SddnTr",
+                    "id": "7vfuTRXIAYJz5Uc8SddnTr",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273c34064a3c5e4a25892a091f3",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02c34064a3c5e4a25892a091f3",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851c34064a3c5e4a25892a091f3",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Nightmare",
+                    "release_date": "2010-07-25",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:7vfuTRXIAYJz5Uc8SddnTr"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0nmQIMXWTXfhgOBdNzhGOs"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0nmQIMXWTXfhgOBdNzhGOs",
+                        "id": "0nmQIMXWTXfhgOBdNzhGOs",
+                        "name": "Avenged Sevenfold",
+                        "type": "artist",
+                        "uri": "spotify:artist:0nmQIMXWTXfhgOBdNzhGOs"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 326813,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB11001436"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/7Hr1Ignop7cymbE3FbOtXa"
+                },
+                "href": "https://api.spotify.com/v1/tracks/7Hr1Ignop7cymbE3FbOtXa",
+                "id": "7Hr1Ignop7cymbE3FbOtXa",
+                "is_local": false,
+                "is_playable": true,
+                "name": "So Far Away",
+                "track_number": 6,
+                "type": "track",
+                "uri": "spotify:track:7Hr1Ignop7cymbE3FbOtXa"
+            },
+            "played_at": "2026-12-05T11:54:47.496Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7jy3rLJdDQY21OgRLCZ9sD",
+                            "id": "7jy3rLJdDQY21OgRLCZ9sD",
+                            "name": "Foo Fighters",
+                            "type": "artist",
+                            "uri": "spotify:artist:7jy3rLJdDQY21OgRLCZ9sD"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/30ly6F6Xl0TKmyBCU50Khv"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/30ly6F6Xl0TKmyBCU50Khv",
+                    "id": "30ly6F6Xl0TKmyBCU50Khv",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2734bc9bcdbdc9ac34e37d8b6bb",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e024bc9bcdbdc9ac34e37d8b6bb",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048514bc9bcdbdc9ac34e37d8b6bb",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "The Colour And The Shape",
+                    "release_date": "1997-05-20",
+                    "release_date_precision": "day",
+                    "total_tracks": 14,
+                    "type": "album",
+                    "uri": "spotify:album:30ly6F6Xl0TKmyBCU50Khv"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7jy3rLJdDQY21OgRLCZ9sD",
+                        "id": "7jy3rLJdDQY21OgRLCZ9sD",
+                        "name": "Foo Fighters",
+                        "type": "artist",
+                        "uri": "spotify:artist:7jy3rLJdDQY21OgRLCZ9sD"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 250546,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRW29600011"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5UWwZ5lm5PKu6eKsHAGxOk",
+                "id": "5UWwZ5lm5PKu6eKsHAGxOk",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Everlong",
+                "track_number": 11,
+                "type": "track",
+                "uri": "spotify:track:5UWwZ5lm5PKu6eKsHAGxOk"
+            },
+            "played_at": "2026-12-05T11:49:20.160Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                            "id": "7oPftvlwr6VrsViSDV7fJY",
+                            "name": "Green Day",
+                            "type": "artist",
+                            "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/1AHZd3C3S8m8fFrhFxyk79"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/1AHZd3C3S8m8fFrhFxyk79",
+                    "id": "1AHZd3C3S8m8fFrhFxyk79",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273c2ced39899b0d67cd5a724fa",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02c2ced39899b0d67cd5a724fa",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851c2ced39899b0d67cd5a724fa",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "21st Century Breakdown",
+                    "release_date": "2009-05-15",
+                    "release_date_precision": "day",
+                    "total_tracks": 18,
+                    "type": "album",
+                    "uri": "spotify:album:1AHZd3C3S8m8fFrhFxyk79"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                        "id": "7oPftvlwr6VrsViSDV7fJY",
+                        "name": "Green Day",
+                        "type": "artist",
+                        "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 321093,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRE10900679"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/64yrDBpcdwEdNY9loyEGbX"
+                },
+                "href": "https://api.spotify.com/v1/tracks/64yrDBpcdwEdNY9loyEGbX",
+                "id": "64yrDBpcdwEdNY9loyEGbX",
+                "is_local": false,
+                "is_playable": true,
+                "name": "21 Guns",
+                "track_number": 16,
+                "type": "track",
+                "uri": "spotify:track:64yrDBpcdwEdNY9loyEGbX"
+            },
+            "played_at": "2026-12-04T21:49:57.414Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7FBcuc1gsnv6Y1nwFtNRCb",
+                            "id": "7FBcuc1gsnv6Y1nwFtNRCb",
+                            "name": "My Chemical Romance",
+                            "type": "artist",
+                            "uri": "spotify:artist:7FBcuc1gsnv6Y1nwFtNRCb"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/0FZK97MXMm5mUQ8mtudjuK"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/0FZK97MXMm5mUQ8mtudjuK",
+                    "id": "0FZK97MXMm5mUQ8mtudjuK",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273663b6ce496144fa5c3670ac0",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02663b6ce496144fa5c3670ac0",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851663b6ce496144fa5c3670ac0",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "The Black Parade",
+                    "release_date": "2006-10-20",
+                    "release_date_precision": "day",
+                    "total_tracks": 14,
+                    "type": "album",
+                    "uri": "spotify:album:0FZK97MXMm5mUQ8mtudjuK"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7FBcuc1gsnv6Y1nwFtNRCb",
+                        "id": "7FBcuc1gsnv6Y1nwFtNRCb",
+                        "name": "My Chemical Romance",
+                        "type": "artist",
+                        "uri": "spotify:artist:7FBcuc1gsnv6Y1nwFtNRCb"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 142973,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRE10602909"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/0GgN4MhR5GKn5IcKN0e0rG"
+                },
+                "href": "https://api.spotify.com/v1/tracks/0GgN4MhR5GKn5IcKN0e0rG",
+                "id": "0GgN4MhR5GKn5IcKN0e0rG",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Cancer",
+                "track_number": 8,
+                "type": "track",
+                "uri": "spotify:track:0GgN4MhR5GKn5IcKN0e0rG"
+            },
+            "played_at": "2026-12-04T21:15:59.193Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/2R57sY41L9XvGPiIgHOaYq"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/2R57sY41L9XvGPiIgHOaYq",
+                            "id": "2R57sY41L9XvGPiIgHOaYq",
+                            "name": "The Pretty Reckless",
+                            "type": "artist",
+                            "uri": "spotify:artist:2R57sY41L9XvGPiIgHOaYq"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3sE3S6k6OA1UXWMKQEiaDY"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3sE3S6k6OA1UXWMKQEiaDY",
+                    "id": "3sE3S6k6OA1UXWMKQEiaDY",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2731bb24f217de192d107fecf3a",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e021bb24f217de192d107fecf3a",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048511bb24f217de192d107fecf3a",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Dear God",
+                    "release_date": "2026-06-26",
+                    "release_date_precision": "day",
+                    "total_tracks": 14,
+                    "type": "album",
+                    "uri": "spotify:album:3sE3S6k6OA1UXWMKQEiaDY"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/2R57sY41L9XvGPiIgHOaYq"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/2R57sY41L9XvGPiIgHOaYq",
+                        "id": "2R57sY41L9XvGPiIgHOaYq",
+                        "name": "The Pretty Reckless",
+                        "type": "artist",
+                        "uri": "spotify:artist:2R57sY41L9XvGPiIgHOaYq"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 266340,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "US5262627983"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4vjKlyifY1zWWdEnyizsxp"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4vjKlyifY1zWWdEnyizsxp",
+                "id": "4vjKlyifY1zWWdEnyizsxp",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Rollercoaster Of Life",
+                "track_number": 10,
+                "type": "track",
+                "uri": "spotify:track:4vjKlyifY1zWWdEnyizsxp"
+            },
+            "played_at": "2026-12-04T21:13:28.397Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/5t28BP42x2axFnqOOMg3CM",
+                            "id": "5t28BP42x2axFnqOOMg3CM",
+                            "name": "Five Finger Death Punch",
+                            "type": "artist",
+                            "uri": "spotify:artist:5t28BP42x2axFnqOOMg3CM"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3nEUhPvFBnLSi30EZy931a"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3nEUhPvFBnLSi30EZy931a",
+                    "id": "3nEUhPvFBnLSi30EZy931a",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2738d818a0dce12623d6fb77e7e",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e028d818a0dce12623d6fb77e7e",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048518d818a0dce12623d6fb77e7e",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "AfterLife (Deluxe)",
+                    "release_date": "2024-04-05",
+                    "release_date_precision": "day",
+                    "total_tracks": 16,
+                    "type": "album",
+                    "uri": "spotify:album:3nEUhPvFBnLSi30EZy931a"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/5t28BP42x2axFnqOOMg3CM"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/5t28BP42x2axFnqOOMg3CM",
+                        "id": "5t28BP42x2axFnqOOMg3CM",
+                        "name": "Five Finger Death Punch",
+                        "type": "artist",
+                        "uri": "spotify:artist:5t28BP42x2axFnqOOMg3CM"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 272500,
+                "explicit": true,
+                "external_ids": {
+                    "isrc": "USDPK2300188"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/23h4LDFabfa9jxHkQyU73M"
+                },
+                "href": "https://api.spotify.com/v1/tracks/23h4LDFabfa9jxHkQyU73M",
+                "id": "23h4LDFabfa9jxHkQyU73M",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Judgement Day - Acoustic",
+                "track_number": 14,
+                "type": "track",
+                "uri": "spotify:track:23h4LDFabfa9jxHkQyU73M"
+            },
+            "played_at": "2026-12-04T21:03:01.802Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                            "id": "7oPftvlwr6VrsViSDV7fJY",
+                            "name": "Green Day",
+                            "type": "artist",
+                            "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4uG8q3GPuWHQlRbswMIRS6"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4uG8q3GPuWHQlRbswMIRS6",
+                    "id": "4uG8q3GPuWHQlRbswMIRS6",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273db89b08034de626ebee6823d",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02db89b08034de626ebee6823d",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851db89b08034de626ebee6823d",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Dookie",
+                    "release_date": "1994-02-01",
+                    "release_date_precision": "day",
+                    "total_tracks": 15,
+                    "type": "album",
+                    "uri": "spotify:album:4uG8q3GPuWHQlRbswMIRS6"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7oPftvlwr6VrsViSDV7fJY",
+                        "id": "7oPftvlwr6VrsViSDV7fJY",
+                        "name": "Green Day",
+                        "type": "artist",
+                        "uri": "spotify:artist:7oPftvlwr6VrsViSDV7fJY"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 178000,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRE19900154"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1Dr1fXbc2IxaK1Mu8P8Khz"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1Dr1fXbc2IxaK1Mu8P8Khz",
+                "id": "1Dr1fXbc2IxaK1Mu8P8Khz",
+                "is_local": false,
+                "is_playable": true,
+                "name": "When I Come Around",
+                "track_number": 10,
+                "type": "track",
+                "uri": "spotify:track:1Dr1fXbc2IxaK1Mu8P8Khz"
+            },
+            "played_at": "2026-12-04T20:57:53.405Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/2qk9voo8llSGYcZ6xrBzKx",
+                            "id": "2qk9voo8llSGYcZ6xrBzKx",
+                            "name": "Kings of Leon",
+                            "type": "artist",
+                            "uri": "spotify:artist:2qk9voo8llSGYcZ6xrBzKx"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/5CZR6ljD0x9fTiS4mh9wMp"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/5CZR6ljD0x9fTiS4mh9wMp",
+                    "id": "5CZR6ljD0x9fTiS4mh9wMp",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2732519d01c0cca06f134eeadd8",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e022519d01c0cca06f134eeadd8",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048512519d01c0cca06f134eeadd8",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Only By The Night",
+                    "release_date": "2008-09-23",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:5CZR6ljD0x9fTiS4mh9wMp"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/2qk9voo8llSGYcZ6xrBzKx",
+                        "id": "2qk9voo8llSGYcZ6xrBzKx",
+                        "name": "Kings of Leon",
+                        "type": "artist",
+                        "uri": "spotify:artist:2qk9voo8llSGYcZ6xrBzKx"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 230760,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRC10800301"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5VGlqQANWDKJFl0MBG3sg2"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5VGlqQANWDKJFl0MBG3sg2",
+                "id": "5VGlqQANWDKJFl0MBG3sg2",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Use Somebody",
+                "track_number": 4,
+                "type": "track",
+                "uri": "spotify:track:5VGlqQANWDKJFl0MBG3sg2"
+            },
+            "played_at": "2026-12-04T20:17:48.037Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/0djV4iaxhNfYWpH60ia85o"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/0djV4iaxhNfYWpH60ia85o",
+                            "id": "0djV4iaxhNfYWpH60ia85o",
+                            "name": "Joan Osborne",
+                            "type": "artist",
+                            "uri": "spotify:artist:0djV4iaxhNfYWpH60ia85o"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/1qgjfFOO3IMDimAuAWZLLt"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/1qgjfFOO3IMDimAuAWZLLt",
+                    "id": "1qgjfFOO3IMDimAuAWZLLt",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27378cb3d2e25c2424c1eee3fe5",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0278cb3d2e25c2424c1eee3fe5",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485178cb3d2e25c2424c1eee3fe5",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Relish",
+                    "release_date": "1995-01-01",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:1qgjfFOO3IMDimAuAWZLLt"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/0djV4iaxhNfYWpH60ia85o"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/0djV4iaxhNfYWpH60ia85o",
+                        "id": "0djV4iaxhNfYWpH60ia85o",
+                        "name": "Joan Osborne",
+                        "type": "artist",
+                        "uri": "spotify:artist:0djV4iaxhNfYWpH60ia85o"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 320466,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USPR39500200"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1xNmF1Uep5OGutizZSbKvd"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1xNmF1Uep5OGutizZSbKvd",
+                "id": "1xNmF1Uep5OGutizZSbKvd",
+                "is_local": false,
+                "is_playable": true,
+                "name": "One Of Us",
+                "track_number": 6,
+                "type": "track",
+                "uri": "spotify:track:1xNmF1Uep5OGutizZSbKvd"
+            },
+            "played_at": "2026-12-04T20:00:08.536Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/7FBcuc1gsnv6Y1nwFtNRCb",
+                            "id": "7FBcuc1gsnv6Y1nwFtNRCb",
+                            "name": "My Chemical Romance",
+                            "type": "artist",
+                            "uri": "spotify:artist:7FBcuc1gsnv6Y1nwFtNRCb"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2wPnKggTK3QhYAKL7Q0vvr"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2wPnKggTK3QhYAKL7Q0vvr",
+                    "id": "2wPnKggTK3QhYAKL7Q0vvr",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2736fbf4bb780a9cbc34b3f35da",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e026fbf4bb780a9cbc34b3f35da",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048516fbf4bb780a9cbc34b3f35da",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Danger Days: The True Lives of the Fabulous Killjoys",
+                    "release_date": "2010-11-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 15,
+                    "type": "album",
+                    "uri": "spotify:album:2wPnKggTK3QhYAKL7Q0vvr"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/7FBcuc1gsnv6Y1nwFtNRCb",
+                        "id": "7FBcuc1gsnv6Y1nwFtNRCb",
+                        "name": "My Chemical Romance",
+                        "type": "artist",
+                        "uri": "spotify:artist:7FBcuc1gsnv6Y1nwFtNRCb"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 270386,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USRE11000889"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1mX6SYJ1ZpcoxQUiER8wOI"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1mX6SYJ1ZpcoxQUiER8wOI",
+                "id": "1mX6SYJ1ZpcoxQUiER8wOI",
+                "is_local": false,
+                "is_playable": true,
+                "name": "SING",
+                "track_number": 4,
+                "type": "track",
+                "uri": "spotify:track:1mX6SYJ1ZpcoxQUiER8wOI"
+            },
+            "played_at": "2026-12-04T19:54:47.590Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                            "id": "6XyY86QOPPrYVGvF9ch6wz",
+                            "name": "Linkin Park",
+                            "type": "artist",
+                            "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4Gfnly5CzMJQqkUFfoHaP3"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4Gfnly5CzMJQqkUFfoHaP3",
+                    "id": "4Gfnly5CzMJQqkUFfoHaP3",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2735f1f51d14e8bea89484ecd1b",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e025f1f51d14e8bea89484ecd1b",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048515f1f51d14e8bea89484ecd1b",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Meteora",
+                    "release_date": "2003-03-25",
+                    "release_date_precision": "day",
+                    "total_tracks": 13,
+                    "type": "album",
+                    "uri": "spotify:album:4Gfnly5CzMJQqkUFfoHaP3"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                        "id": "6XyY86QOPPrYVGvF9ch6wz",
+                        "name": "Linkin Park",
+                        "type": "artist",
+                        "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 162106,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB10300468"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4Yf5bqU3NK4kNOypcrLYwU"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4Yf5bqU3NK4kNOypcrLYwU",
+                "id": "4Yf5bqU3NK4kNOypcrLYwU",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Faint",
+                "track_number": 7,
+                "type": "track",
+                "uri": "spotify:track:4Yf5bqU3NK4kNOypcrLYwU"
+            },
+            "played_at": "2026-12-04T19:47:49.294Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                            "id": "6XyY86QOPPrYVGvF9ch6wz",
+                            "name": "Linkin Park",
+                            "type": "artist",
+                            "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4Gfnly5CzMJQqkUFfoHaP3"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4Gfnly5CzMJQqkUFfoHaP3",
+                    "id": "4Gfnly5CzMJQqkUFfoHaP3",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2735f1f51d14e8bea89484ecd1b",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e025f1f51d14e8bea89484ecd1b",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048515f1f51d14e8bea89484ecd1b",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Meteora",
+                    "release_date": "2003-03-25",
+                    "release_date_precision": "day",
+                    "total_tracks": 13,
+                    "type": "album",
+                    "uri": "spotify:album:4Gfnly5CzMJQqkUFfoHaP3"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                        "id": "6XyY86QOPPrYVGvF9ch6wz",
+                        "name": "Linkin Park",
+                        "type": "artist",
+                        "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 162106,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB10300468"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/4Yf5bqU3NK4kNOypcrLYwU"
+                },
+                "href": "https://api.spotify.com/v1/tracks/4Yf5bqU3NK4kNOypcrLYwU",
+                "id": "4Yf5bqU3NK4kNOypcrLYwU",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Faint",
+                "track_number": 7,
+                "type": "track",
+                "uri": "spotify:track:4Yf5bqU3NK4kNOypcrLYwU"
+            },
+            "played_at": "2026-12-04T18:19:57.312Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/4NiJW4q9ichVqL1aUsgGAN"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/4NiJW4q9ichVqL1aUsgGAN",
+                            "id": "4NiJW4q9ichVqL1aUsgGAN",
+                            "name": "A Day To Remember",
+                            "type": "artist",
+                            "uri": "spotify:artist:4NiJW4q9ichVqL1aUsgGAN"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/6MEv8dNtVbKDW1WG4Hk6WZ"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/6MEv8dNtVbKDW1WG4Hk6WZ",
+                    "id": "6MEv8dNtVbKDW1WG4Hk6WZ",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2730b02af77159866fe3e011c76",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e020b02af77159866fe3e011c76",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048510b02af77159866fe3e011c76",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Homesick",
+                    "release_date": "2009-02-03",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:6MEv8dNtVbKDW1WG4Hk6WZ"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/4NiJW4q9ichVqL1aUsgGAN"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/4NiJW4q9ichVqL1aUsgGAN",
+                        "id": "4NiJW4q9ichVqL1aUsgGAN",
+                        "name": "A Day To Remember",
+                        "type": "artist",
+                        "uri": "spotify:artist:4NiJW4q9ichVqL1aUsgGAN"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 180840,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USVIC0944803"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/2dwhns14pjuxxcM5a0eOow"
+                },
+                "href": "https://api.spotify.com/v1/tracks/2dwhns14pjuxxcM5a0eOow",
+                "id": "2dwhns14pjuxxcM5a0eOow",
+                "is_local": false,
+                "is_playable": true,
+                "name": "I'm Made Of Wax, Larry, What Are You Made Of?",
+                "track_number": 3,
+                "type": "track",
+                "uri": "spotify:track:2dwhns14pjuxxcM5a0eOow"
+            },
+            "played_at": "2026-12-04T18:19:25.074Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                            "id": "6XyY86QOPPrYVGvF9ch6wz",
+                            "name": "Linkin Park",
+                            "type": "artist",
+                            "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2tlTBLz2w52rpGCLBGyGw6"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2tlTBLz2w52rpGCLBGyGw6",
+                    "id": "2tlTBLz2w52rpGCLBGyGw6",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2736e996745f2c7b8036abef213",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e026e996745f2c7b8036abef213",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048516e996745f2c7b8036abef213",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Minutes to Midnight",
+                    "release_date": "2007-05-14",
+                    "release_date_precision": "day",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:2tlTBLz2w52rpGCLBGyGw6"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/6XyY86QOPPrYVGvF9ch6wz",
+                        "id": "6XyY86QOPPrYVGvF9ch6wz",
+                        "name": "Linkin Park",
+                        "type": "artist",
+                        "uri": "spotify:artist:6XyY86QOPPrYVGvF9ch6wz"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 209306,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USWB10701212"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/0sp00HSXkQyqTa6QqM0O8V"
+                },
+                "href": "https://api.spotify.com/v1/tracks/0sp00HSXkQyqTa6QqM0O8V",
+                "id": "0sp00HSXkQyqTa6QqM0O8V",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Leave Out All The Rest",
+                "track_number": 3,
+                "type": "track",
+                "uri": "spotify:track:0sp00HSXkQyqTa6QqM0O8V"
+            },
+            "played_at": "2026-12-04T18:16:22.903Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56",
+                            "id": "1w5Kfo2jwwIPruYS2UWh56",
+                            "name": "Pearl Jam",
+                            "type": "artist",
+                            "uri": "spotify:artist:1w5Kfo2jwwIPruYS2UWh56"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/5B4PYA7wNN4WdEXdIJu58a"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/5B4PYA7wNN4WdEXdIJu58a",
+                    "id": "5B4PYA7wNN4WdEXdIJu58a",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e022d0e5ab5bd2e234fbcffa3e0",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048512d0e5ab5bd2e234fbcffa3e0",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Ten",
+                    "release_date": "1991-08-27",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:5B4PYA7wNN4WdEXdIJu58a"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56",
+                        "id": "1w5Kfo2jwwIPruYS2UWh56",
+                        "name": "Pearl Jam",
+                        "type": "artist",
+                        "uri": "spotify:artist:1w5Kfo2jwwIPruYS2UWh56"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 342653,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "USSM19100412"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5Xak5fmy089t0FYmh3VJiY"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5Xak5fmy089t0FYmh3VJiY",
+                "id": "5Xak5fmy089t0FYmh3VJiY",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Black",
+                "track_number": 5,
+                "type": "track",
+                "uri": "spotify:track:5Xak5fmy089t0FYmh3VJiY"
+            },
+            "played_at": "2026-12-04T18:12:42.505Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:0waTMY1SZUeOkK2xW4jblv",
+                "href": "https://api.spotify.com/v1/playlists/0waTMY1SZUeOkK2xW4jblv",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/0waTMY1SZUeOkK2xW4jblv"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2qK5koEmC0NIKohGdGeqX6"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2qK5koEmC0NIKohGdGeqX6",
+                    "id": "2qK5koEmC0NIKohGdGeqX6",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2738b03e1d33202f2c805b6407c",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e028b03e1d33202f2c805b6407c",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048518b03e1d33202f2c805b6407c",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Teoria Dinâmica Gastativa",
+                    "release_date": "2005-02-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 16,
+                    "type": "album",
+                    "uri": "spotify:album:2qK5koEmC0NIKohGdGeqX6"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 178666,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRSP80500007"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/6F1kCUTjvdALqB6p5VkqwR"
+                },
+                "href": "https://api.spotify.com/v1/tracks/6F1kCUTjvdALqB6p5VkqwR",
+                "id": "6F1kCUTjvdALqB6p5VkqwR",
+                "is_local": false,
+                "is_playable": true,
+                "name": "História de Verão",
+                "track_number": 2,
+                "type": "track",
+                "uri": "spotify:track:6F1kCUTjvdALqB6p5VkqwR"
+            },
+            "played_at": "2026-12-04T18:03:30.398Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/7ag9OTpgT4VztvxcUhFAOJ"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/7ag9OTpgT4VztvxcUhFAOJ",
+                    "id": "7ag9OTpgT4VztvxcUhFAOJ",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273f2c1f16f4be57987c917cbcb",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02f2c1f16f4be57987c917cbcb",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851f2c1f16f4be57987c917cbcb",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Nu",
+                    "release_date": "2014-10-07",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:7ag9OTpgT4VztvxcUhFAOJ"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 203920,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRDEP1400282"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5gszRSnT5FnH1Dl2ZKX0gT"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5gszRSnT5FnH1Dl2ZKX0gT",
+                "id": "5gszRSnT5FnH1Dl2ZKX0gT",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Coisa Pouca",
+                "track_number": 9,
+                "type": "track",
+                "uri": "spotify:track:5gszRSnT5FnH1Dl2ZKX0gT"
+            },
+            "played_at": "2026-12-04T18:00:31.201Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2qK5koEmC0NIKohGdGeqX6"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2qK5koEmC0NIKohGdGeqX6",
+                    "id": "2qK5koEmC0NIKohGdGeqX6",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2738b03e1d33202f2c805b6407c",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e028b03e1d33202f2c805b6407c",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048518b03e1d33202f2c805b6407c",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Teoria Dinâmica Gastativa",
+                    "release_date": "2005-02-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 16,
+                    "type": "album",
+                    "uri": "spotify:album:2qK5koEmC0NIKohGdGeqX6"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 173360,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRSP80500002"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5teAcN3Pznv5ioR61vDyBF"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5teAcN3Pznv5ioR61vDyBF",
+                "id": "5teAcN3Pznv5ioR61vDyBF",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Cara Esperto",
+                "track_number": 6,
+                "type": "track",
+                "uri": "spotify:track:5teAcN3Pznv5ioR61vDyBF"
+            },
+            "played_at": "2026-12-04T17:57:06.799Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3rTCTUpjm9Rpfu1DZ5kExZ"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3rTCTUpjm9Rpfu1DZ5kExZ",
+                    "id": "3rTCTUpjm9Rpfu1DZ5kExZ",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27344897aeef38b71c75db36f70",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0244897aeef38b71c75db36f70",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485144897aeef38b71c75db36f70",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Alegria Compartilhada",
+                    "release_date": "2011",
+                    "release_date_precision": "year",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:3rTCTUpjm9Rpfu1DZ5kExZ"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 182240,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRHFT1100001"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/6Za1oixZJNLcKR8SDeH8hq"
+                },
+                "href": "https://api.spotify.com/v1/tracks/6Za1oixZJNLcKR8SDeH8hq",
+                "id": "6Za1oixZJNLcKR8SDeH8hq",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Alegria Compartilhada",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:6Za1oixZJNLcKR8SDeH8hq"
+            },
+            "played_at": "2026-12-04T17:54:12.874Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "single",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/10BnifmBDBz6SZnTvGikoc"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/10BnifmBDBz6SZnTvGikoc",
+                    "id": "10BnifmBDBz6SZnTvGikoc",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2732b566f1d295a3187e0ea4eb3",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e022b566f1d295a3187e0ea4eb3",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048512b566f1d295a3187e0ea4eb3",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Solto",
+                    "release_date": "2013-07-09",
+                    "release_date_precision": "day",
+                    "total_tracks": 3,
+                    "type": "album",
+                    "uri": "spotify:album:10BnifmBDBz6SZnTvGikoc"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 181853,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRDEP1300105"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1T1ngushHbhCVW5lowUVOE"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1T1ngushHbhCVW5lowUVOE",
+                "id": "1T1ngushHbhCVW5lowUVOE",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Ahorita",
+                "track_number": 1,
+                "type": "track",
+                "uri": "spotify:track:1T1ngushHbhCVW5lowUVOE"
+            },
+            "played_at": "2026-12-04T17:47:43.805Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/7ag9OTpgT4VztvxcUhFAOJ"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/7ag9OTpgT4VztvxcUhFAOJ",
+                    "id": "7ag9OTpgT4VztvxcUhFAOJ",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b273f2c1f16f4be57987c917cbcb",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e02f2c1f16f4be57987c917cbcb",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00004851f2c1f16f4be57987c917cbcb",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Nu",
+                    "release_date": "2014-10-07",
+                    "release_date_precision": "day",
+                    "total_tracks": 11,
+                    "type": "album",
+                    "uri": "spotify:album:7ag9OTpgT4VztvxcUhFAOJ"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 152966,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRDEP1400281"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1PxruoKG4DZiuviXfzB8Q2"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1PxruoKG4DZiuviXfzB8Q2",
+                "id": "1PxruoKG4DZiuviXfzB8Q2",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Arriba y Avante",
+                "track_number": 8,
+                "type": "track",
+                "uri": "spotify:track:1PxruoKG4DZiuviXfzB8Q2"
+            },
+            "played_at": "2026-12-04T17:44:41.513Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/3rTCTUpjm9Rpfu1DZ5kExZ"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/3rTCTUpjm9Rpfu1DZ5kExZ",
+                    "id": "3rTCTUpjm9Rpfu1DZ5kExZ",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b27344897aeef38b71c75db36f70",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e0244897aeef38b71c75db36f70",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000485144897aeef38b71c75db36f70",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Alegria Compartilhada",
+                    "release_date": "2011",
+                    "release_date_precision": "year",
+                    "total_tracks": 12,
+                    "type": "album",
+                    "uri": "spotify:album:3rTCTUpjm9Rpfu1DZ5kExZ"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 234213,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRHFT1100002"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/5qqX94LOlNMaiZ9ceyC5rW"
+                },
+                "href": "https://api.spotify.com/v1/tracks/5qqX94LOlNMaiZ9ceyC5rW",
+                "id": "5qqX94LOlNMaiZ9ceyC5rW",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Quem Vai, Vai",
+                "track_number": 2,
+                "type": "track",
+                "uri": "spotify:track:5qqX94LOlNMaiZ9ceyC5rW"
+            },
+            "played_at": "2026-12-04T17:42:08.015Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/4bCPhdlPlpR65r6B9SmgNb"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/4bCPhdlPlpR65r6B9SmgNb",
+                    "id": "4bCPhdlPlpR65r6B9SmgNb",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2739ca5ac7cbea4f4934e25f5f8",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e029ca5ac7cbea4f4934e25f5f8",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048519ca5ac7cbea4f4934e25f5f8",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Polisenso",
+                    "release_date": "2008",
+                    "release_date_precision": "year",
+                    "total_tracks": 19,
+                    "type": "album",
+                    "uri": "spotify:album:4bCPhdlPlpR65r6B9SmgNb"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 210200,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRHFT0800009"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/1VxSyC1QX0eRI6UmGbop3k"
+                },
+                "href": "https://api.spotify.com/v1/tracks/1VxSyC1QX0eRI6UmGbop3k",
+                "id": "1VxSyC1QX0eRI6UmGbop3k",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Gruvi Quântico",
+                "track_number": 9,
+                "type": "track",
+                "uri": "spotify:track:1VxSyC1QX0eRI6UmGbop3k"
+            },
+            "played_at": "2026-12-04T17:38:13.319Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        },
+        {
+            "track": {
+                "album": {
+                    "album_type": "album",
+                    "artists": [
+                        {
+                            "external_urls": {
+                                "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                            },
+                            "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                            "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                            "name": "Forfun",
+                            "type": "artist",
+                            "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                        }
+                    ],
+                    "external_urls": {
+                        "spotify": "https://open.spotify.com/album/2qK5koEmC0NIKohGdGeqX6"
+                    },
+                    "href": "https://api.spotify.com/v1/albums/2qK5koEmC0NIKohGdGeqX6",
+                    "id": "2qK5koEmC0NIKohGdGeqX6",
+                    "images": [
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d0000b2738b03e1d33202f2c805b6407c",
+                            "width": 640,
+                            "height": 640
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d00001e028b03e1d33202f2c805b6407c",
+                            "width": 300,
+                            "height": 300
+                        },
+                        {
+                            "url": "https://i.scdn.co/image/ab67616d000048518b03e1d33202f2c805b6407c",
+                            "width": 64,
+                            "height": 64
+                        }
+                    ],
+                    "is_playable": true,
+                    "name": "Teoria Dinâmica Gastativa",
+                    "release_date": "2005-02-19",
+                    "release_date_precision": "day",
+                    "total_tracks": 16,
+                    "type": "album",
+                    "uri": "spotify:album:2qK5koEmC0NIKohGdGeqX6"
+                },
+                "artists": [
+                    {
+                        "external_urls": {
+                            "spotify": "https://open.spotify.com/artist/1qIAsl3tIpnX0j4BMi0l5g"
+                        },
+                        "href": "https://api.spotify.com/v1/artists/1qIAsl3tIpnX0j4BMi0l5g",
+                        "id": "1qIAsl3tIpnX0j4BMi0l5g",
+                        "name": "Forfun",
+                        "type": "artist",
+                        "uri": "spotify:artist:1qIAsl3tIpnX0j4BMi0l5g"
+                    }
+                ],
+                "disc_number": 1,
+                "duration_ms": 143466,
+                "explicit": false,
+                "external_ids": {
+                    "isrc": "BRSP80500005"
+                },
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/track/0l4EormoWg4rxYQI6xDb7V"
+                },
+                "href": "https://api.spotify.com/v1/tracks/0l4EormoWg4rxYQI6xDb7V",
+                "id": "0l4EormoWg4rxYQI6xDb7V",
+                "is_local": false,
+                "is_playable": true,
+                "name": "Good Trip",
+                "track_number": 5,
+                "type": "track",
+                "uri": "spotify:track:0l4EormoWg4rxYQI6xDb7V"
+            },
+            "played_at": "2026-12-04T17:34:42.611Z",
+            "context": {
+                "type": "playlist",
+                "uri": "spotify:playlist:5hgmKeF7iKAuGgkKhFIr4h",
+                "href": "https://api.spotify.com/v1/playlists/5hgmKeF7iKAuGgkKhFIr4h",
+                "external_urls": {
+                    "spotify": "https://open.spotify.com/playlist/5hgmKeF7iKAuGgkKhFIr4h"
+                }
+            }
+        }
+    ],
+    "next": "https://api.spotify.com/v1/me/player/recently-played?before=1796405682611&limit=50",
+    "cursors": {
+        "after": "1796508034004",
+        "before": "1796405682611"
+    },
+    "limit": 50,
+    "href": "https://api.spotify.com/v1/me/player/recently-played?limit=50"
+}
